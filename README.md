@@ -1,4 +1,4 @@
-# sitio_web_Orionix
+# Sitio Web Orionix
 
 ## Tabla de Contenidos
 - [Tecnologías utilizadas](#tecnologías-utilizadas)
